@@ -1,3 +1,5 @@
+<img src="images/Felipe de Souza.png">
+
 # Olá Dev, Welcome 
 
 Sou Felipe de Souza, tenho 21 anos, Desenvolvedor Front End, graduando em Ciência da Computação pela Universidade Federal do Cariri (UFCA) focado em criar soluções eficientes, escaláveis e com alta confiabilidade. 
