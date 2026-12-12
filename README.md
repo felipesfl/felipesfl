@@ -8,7 +8,7 @@ Transformo desafios do dia a dia em interfaces web rápidas, intuitivas e escal�
 
 ### Foco de Atuação
 - **Desenvolvimento de Sistemas Web:** Construção de aplicações completa para gestão operacional, controle de dados e dashboards administrativos.
-- **Experiências do Usuário (UI/UX):**Criação de interfaces responsivos, intuitivas e adaptadas para desktop, tablet e mobile.
+- **Experiências do Usuário (UI/UX):** Criação de interfaces responsivos, intuitivas e adaptadas para desktop, tablet e mobile.
 - **Integração e Perfomace:** Conexão eficiente com APIs e estruturação do código limpo e escabilidade e manutenção.
 
 ---
