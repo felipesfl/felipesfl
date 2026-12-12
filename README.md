@@ -1,4 +1,4 @@
-<img src="images/Felipe de Souza.png">
+<img width="100" src="images/Felipe de Souza.png">
 
 # Olá Dev, Welcome 
 
