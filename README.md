@@ -1,4 +1,4 @@
-<img width="900" src="images/Felipe de Souza.png">
+<img width="900" src="images/Felipe de Souza.svg">
 
 # Olá, eu sou o Felipe de Souza
 
@@ -35,7 +35,7 @@ Transformo desafios do dia a dia em interfaces web rápidas, intuitivas e escal�
 
 ---
 
-## Vamos conversar ?
+## Vamos conversar?
 
 - **LinkedIn** [www.linkedin.com/in/felipe-de-souza-67541a273](https://linkedin.com)
 - **Email** felipeferreira.desenvolvedor@gmail.com
