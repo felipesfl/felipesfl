@@ -1,4 +1,4 @@
-<img width="900" src="images/Felipe de Souza.svg">
+<img width="900" src="images/Felipe de Souza.png">
 
 # Olá, eu sou o Felipe de Souza
 
